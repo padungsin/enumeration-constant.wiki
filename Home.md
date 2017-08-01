@@ -43,3 +43,9 @@
 
 # Place jar file
     EAP_HOME/standalone/lib/ext/
+
+# Create Enumeration
+    Fact: PolicyObject
+    Field: policyStatus
+    Context: (new com.aviva.documentroute.constant.jpa.manager.EnumerationConstantManager()).getEnumerationList("PolicyObject", "policyStatus")
+
